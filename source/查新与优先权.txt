@@ -1,0 +1,48 @@
+《单次过手减法博弈的指数级原像》查新与署名记录
+梁家聪（Jiacong Liang）　研究稿 v1.0　检索截止 2026 年 12 月 2 日（北京时间）
+
+一、检索的是哪个命题
+研究对象为正常玩法下的一个石子堆。过手由双方共用，终止局面禁止过手，正常取子时保留尚存的过手机会。比较的是每一个堆长上的全部 Sprague–Grundy 值。比较范围包括所有有限正整数步长集。对于基础规则 {2d+e,3d+e,6d+2e}，本稿给出完整逆像、普通值的区间读出和扩张刚性的充要条件。在 e=1 时还给出不同普通序列的精确数目 2^(d−1)。
+
+二、最接近的研究与归属
+1. Richard M. Low，arXiv:2611.30147v2。定理 18 已给出 {5,7,14} 和 {5,6,7,14} 的过手态相同、普通态不同。注 20 已给出同时乘以任意整数的例子。它们分别对应本稿的 (d,e)=(2,1) 和 (2k,k) 中的特定两组规则。两种现象及这些例子的优先贡献应归于 Low。其第 7 节提出一般有限规则集的刚性分类问题。2026-11-23 有 v1，2026-11-29 有 v2。
+https://arxiv.org/html/2611.30147v2
+
+2. Low 的双步长论文给出两个步长的序列分类。Larsson、Manabe 和 Miyadera 的论文研究共享过手模型与反向 mex。两项研究的具体定理及模型在论文第 1 节交代。
+https://arxiv.org/abs/2610.25829
+https://arxiv.org/html/2605.14321v1
+
+3. Nhan Bao Ho，Theoretical Computer Science 582 (2015), 35–47，研究普通 Grundy 值的三步长扩张。Horrocks 和 Nowakowski，Integers 3 (2003), G01，研究可在取子时弃去过手的八进制模型及正则性。Suetsugu 从规则变换研究反常玩法与过手的对偶，Miyadera 和 Manabe 从多维巧克力游戏研究 Nim 带过手。这些工作的研究问题和单堆逆像不同。
+https://doi.org/10.1016/j.tcs.2015.03.025
+https://math.colgate.edu/~integers/dg1/dg1.pdf
+https://arxiv.org/abs/2607.18682
+https://arxiv.org/abs/2207.09134
+
+三、查找方式与范围
+先检索 single pass、subtraction games、pass-equivalent、pass-state rigidity、compatible expansion、reconstruction、ordinary sequences、primitive families、inverse、exponential，以及“减法博弈 单次 跳过 扩张 刚性”等组合。再阅读最接近的原文定理、注释、结语与引文。还核对了工作区已有中文研究稿的题目和摘要，特别是奇数步长的回文前缀稿，后者的对象为包含步长 1 的奇数步长族。
+
+索引接口的检索式、返回记录和标识符在 literature-index.json。arXiv 题名/摘要组合查询返回 9 条，属于本模型附近的数学论文有 3 篇。限制 math.CO 或 cs.GT 后扩大“pass / pass move”检索，返回 5 条。另一项短语检索返回 7 条，包含纽结或机器学习中的异义用法。Crossref 和 OpenAlex 各检查了相关性排序的前 12 条，另用 Crossref 查核 Ho 的 DOI。DataCite 的题名查询返回 5 条。Semantic Scholar 对 Low 一文返回的引用该文的记录列表为空。各索引更新有时滞，尤其是距 Low 的 v2 仅数日。这一空列表只说明该接口在检索时的状态。
+
+按这些来源的公开记录，本次没有检出本稿的完整双参数逆像、窗口公式和恰为 2^(d−1) 的本原族结论。一般刚性分类仍开放。未收录的预印本、不同语言或不同表述的定理及未公开手稿均在检索能力之外。本记录是一项有范围的查新判断。人类同行仍需审查证明陈述与学术贡献。
+
+四、其他候选方向
+短码长删除纠错码已有 LLM 搜索和公开构造，新进展须逐参数对照已有码。网格上的受限广播支配数已有若干网格族的精确值与周期最优性结果。覆盖设计的 La Jolla 数据库已经冻结，超过旧表中的记录仍须与后续数据库和论文比对。本轮选择组合博弈，是因为有能逐条对照的近期公开问题，而且能够从合法操作直接形式化一个无穷参数族。
+https://arxiv.org/abs/2504.00613v2
+https://dmtcs.episciences.org/en/articles/11478
+https://dmgordon.org/ljcr/
+
+五、个人署名、公开时间与正式投稿
+中文稿、英文稿、PDF 元数据和引文条目均以梁家聪署名。研究与写作的 AI 使用情况载于两个语言版本末页。作者本人仍需审阅并能负责解释署名提交的结果。研究稿日期和文件哈希识别本地版本。公开首发需要实际公开的记录。此包未登记公开 DOI，亦未获学术期刊接收。
+
+若决定披露，可使用本人控制的账户把论文和正式证明作为同一版本公开，并关联本人的 ORCID。Zenodo 在记录发布时登记 DOI。记录的上传时间、公开版本页面和所附文件可作为独立参照。可编辑的 publication date 字段和预留的 DOI 本身不能代替公开版本。arXiv 也保存版本历史，并设有投稿和内容审核程序。
+https://help.zenodo.org/docs/deposit/describe-records/reserve-doi/
+https://help.zenodo.org/docs/deposit/describe-records/publication-date/
+https://help.zenodo.org/docs/deposit/describe-records/creators/
+https://info.arxiv.org/help/submit/index.html
+
+如果后来有作者发表重叠结果，可按定理逐项对照双方陈述、覆盖范围、可核验证明和可查版本时间。已有更早公开且已证明的同一结果，应在后稿中引用并限定增量贡献。若本人有更早、可审计且包含该证明的公开版本，可凭材料请对方或期刊编辑补充引用或更正优先权说明。时间在先能支持主张，无法自动裁定唯一第一发现人。独立证明、不同证明和推广仍可能发表。版权通常保护符合条件的具体表达，数学概念本身不在这种排他保护之内。
+https://www.wipo.int/en/web/copyright/protection
+
+期刊的 AI 政策各异。Electronic Journal of Combinatorics 明确要求署名作者亲自核查 AI 辅助发现的论证，并提供足够细节供他人检查。Integers 允许一定的 AI 辅助，同时要求论文叙事和措辞由作者本人撰写。因此，本次 AI 起草的版本若考虑投 Integers，须由作者重新撰写相应文字。期刊选择、本人核查和公开提交均由梁家聪决定。
+https://www.combinatorics.org/ojs/index.php/eljc/about
+https://math.colgate.edu/~integers/submit.html

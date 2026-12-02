@@ -1,0 +1,28 @@
+% Common mathematical tables for the two versions.
+\newcommand{\wordsdisplay}{\begin{align}
+ B_S &=
+ 0^a\,1^a\,2^d\,0^d\,2^e\,3^d\,1^d\,3^e\,\Cword_S ,
+ \label{eq:ordinary}\\
+ I &= 0^a\,2^a\,1^a\,4^d\,2^d\,0^d\,3^e\,1^d\,3^d ,
+ \label{eq:initial}\\
+ J &= 2^d\,0^a\,1^{d+e}\,2^{2d}\,0^d\,3^e\,1^{2d} .
+ \label{eq:tail}
+\end{align}}
+\newcommand{\collisionrows}{
+$I_1,I_1$ & $-a$ & $a$ \\
+$I_2,I_5$ & $b$ & $2b$ \\
+$I_1,I_6$ & $2b$ & $9d+3e$ \\
+$J_2,J_2+P$ & $7d+2e$ & $11d+4e$ \\
+$I_1,J_2$ & $10d+3e$ & $14d+5e$ \\
+$I_3,J_7$ & $12d+4e$ & $16d+5e$ \\
+$I_1,J_5$ & $15d+5e$ & $18d+6e$ \\
+$I_3,J_3+P$ & $17d+5e$ & $20d+7e$}
+\newcommand{\anchorrow}{
+$a$ & $a$ & $2$ & $0,1$\\
+$b$ & $3a+d-1$ & $4$ & $2,3$\\
+$2b$ & $3a$ & $4$ & $0,3$}
+\newcommand{\certrows}{
+$(1,0)$ & $2,3$ & $9$ & $21$ & $19$\\
+$(2,1)$ & $5,7$ & $21$ & $27$ & $21$\\
+$(1,1)$ & $3,4$ & $12$ & $24$ & $21$}
+

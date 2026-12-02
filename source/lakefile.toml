@@ -1,0 +1,6 @@
+name = "pass-fibres"
+version = "1.0.0"
+defaultTargets = ["Fibres"]
+
+[[lean_lib]]
+name = "Fibres"

@@ -1,0 +1,25 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[left=27mm,right=27mm,top=24mm,bottom=24mm,headheight=14pt,headsep=7mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[no-math]{fontspec}
+\usepackage{xeCJK}
+\IfFontExistsTF{SimSun}{\setCJKmainfont[BoldFont=SimHei,ItalicFont=KaiTi]{SimSun}}{\setCJKmainfont[BoldFont=FandolSong-Bold,ItalicFont=FandolKai-Regular]{FandolSong-Regular}}
+\usepackage{fancyhdr}
+\usepackage[unicode,hidelinks]{hyperref}
+\hypersetup{pdfauthor={梁家聪 (Jiacong Liang)},pdftitle={\arttitle},pdfsubject={Combinatorial game theory, MSC 91A46}}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small\shorttitle}\fancyhead[R]{\small\authshort}\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.25pt}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\small\thepage}\renewcommand{\headrulewidth}{0pt}}
+\theoremstyle{plain}
+\newtheorem{thm}{\theoname}
+\newtheorem{lem}[thm]{\lemmaname}
+\newtheorem{cor}[thm]{\corname}
+\DeclareMathOperator{\mex}{mex}
+\newcommand{\N}{\mathbb N_0}
+\newcommand{\F}{\mathcal F_{d,e}}
+\newcommand{\E}{E_j(S)}
+\newcommand{\Cword}{\mathsf C}
+\newcommand{\arthead}{\begin{center}{\LARGE\bfseries \displaytitle\par}\vspace{10pt}{\large\authorline\par}\vspace{4pt}{\small\dateline\par}\end{center}\thispagestyle{plain}}
+\setlength{\parindent}{1.2em}\setlength{\emergencystretch}{1.5em}
+\setlength{\abovedisplayskip}{8pt}\setlength{\belowdisplayskip}{8pt}\raggedbottom
+

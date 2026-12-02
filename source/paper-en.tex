@@ -1,0 +1,130 @@
+\def\arttitle{Exponential fibres of the single-pass subtraction game}
+\def\displaytitle{Exponential fibres of the single-pass\\[3pt] subtraction game}
+\def\shorttitle{Exponential fibres of the single-pass subtraction game}
+\def\authshort{J. Liang}\def\authorline{Jiacong Liang\quad 梁家聪}
+\def\dateline{Research manuscript v1.0 \quad 2 December 2026}
+\def\theoname{Theorem}\def\lemmaname{Lemma}\def\corname{Corollary}
+\input{layout}\input{tables}
+\begin{document}\arthead
+\begin{abstract}
+How much does the complete Sprague--Grundy sequence of a subtraction game with one shared pass reveal about its moves? For $d\ge1$, $0\le e\le d$, put $a=2d+e$ and $b=3d+e$. We determine all finite positive move sets with the same pass-available sequence as $\{a,b,2b\}$. They contain these three moves and an arbitrary subset of the integers strictly between $a$ and $b$. Their ordinary Grundy sequences differ only on the last $d-e$ residues of a period of length $3b$. Each such residue records whether a specified interval of $e$ moves is occupied. At $e=1$, exactly $2^{d-1}$ different ordinary sequences give the same pass-available sequence, with $\gcd(a,b)=1$. The proof gives a rigidity criterion throughout this family. The classification, readout and exact exponential count have been verified in Lean~4.
+\end{abstract}
+\noindent\textit{Keywords.} Subtraction game, Sprague--Grundy sequence, pass move, inverse problem.\\
+\noindent\textit{2020 Mathematics Subject Classification.} 91A46.
+
+\section{The inverse problem}
+Players alternate subtracting a member of a finite set $S\subset\{1,2,\ldots\}$ from a heap, leaving a nonnegative heap. The player with no move loses. A single shared pass, when available, uses one turn without changing the heap. It is legal precisely when a subtraction is legal. A subtraction preserves an unused pass. We write $g_S(n)$ for the ordinary Grundy value and $h_S(n)$ for the value with the pass available. A zero value means that the player to move loses under optimal play. A \emph{fibre} of $S\mapsto h_S$ consists of all move sets producing one specified sequence on every heap.
+
+Ho studied expansions preserving the ordinary sequence \cite{ho}. Horrocks and Nowakowski gave periodicity tests for an octal variant in which a player may also discard the pass while making a move \cite{horrocks}. Larsson, Manabe and Miyadera studied subtraction with a shared pass \cite{lmm}. Low determined the two-move sequences \cite{lowtwo}, then classified their compatible expansions and exhibited the pair $\{5,7,14\}$ and $\{5,6,7,14\}$ with equal $h$ and distinct $g$ \cite[Thm.~18]{low}. His Remark~20 gives all common dilations of this pair. The following classification allows an arbitrary competing move set.
+
+\begin{thm}[Complete fibre]\label{th:fibre}
+Let $d\ge1$ and $0\le e\le d$ be integers. Put $a=2d+e$, $b=3d+e$ and $S_0=\{a,b,2b\}$. For every finite set $S$ of positive moves,
+\[
+ h_S=h_{S_0}\quad\Longleftrightarrow\quad
+ S_0\subseteq S\subseteq [a,b]_{\mathbb Z}\cup\{2b\}.
+\]
+\end{thm}
+We denote the family on the right by $\F$. Its $d-1$ optional moves can be chosen independently. The ordinary information preserved by this choice is determined next.
+
+\newpage
+\section{Reading the ordinary sequence}
+Write $P=3b$, $N=P+a$, $u=d-e$ and $L=P-u$. For $0\le j<u$ define
+\[
+ E_j(S)=S\cap\{a+j+1,\ldots,a+j+e\}.
+\]
+An interval of zero length is empty. Let $\Cword_S$ be the length-$u$ word whose $j$th symbol, indexed from zero, is $4$ if $E_j(S)\ne\varnothing$ and $2$ otherwise. Superscripts on symbols denote repetition and juxtaposition denotes concatenation.
+
+\begin{thm}[Value sequences]\label{th:words}
+For $S\in\F$, the words $g_S$ and $h_S$ are respectively $B_S^\infty$ and $I J^\infty$, where
+\wordsdisplay
+In particular $|B_S|=|J|=P$, $|I|=N$ and $g_S(L+j)=\Cword_S(j)$.
+\end{thm}
+
+\begin{cor}[Exponentially many ordinary sequences]\label{cor:many}
+For each $m\ge0$, take $d=m+1$ and $e=1$. Exactly $2^m$ distinct ordinary sequences occur among \emph{all} finite positive move sets with $h_S=h_{S_0}$.
+\end{cor}
+\begin{proof}
+Theorem~\ref{th:fibre} leaves exactly $m$ optional moves. Now $E_j(S)$ can contain only $a+j+1$. Reading $g_S(L+j)$ for $0\le j<m$ recovers their membership one by one. Every binary choice is attained. Finally $\gcd(a,b)=\gcd(2d+1,d)=1$, so these base triples are primitive.
+\end{proof}
+
+For $d=4,e=1$, the compulsory moves are $9,13,26$. The optional moves $10,11,12$ appear in that order at the readout heaps $36,37,38$. Taking $10$ and $12$ gives ordinary values $(4,2,4)$ there. Omitting all three gives $(2,2,2)$. Both games have pass values $(0,0,0)$ there and agree in the pass state at every other heap as well. The ordinary distinction can be observed in play. Adding a separate ordinary Nim heap of size $2$ gives nim-sum zero precisely at a readout with value $2$.
+
+\begin{cor}[Rigidity]\label{cor:rigid}
+Call $S$ rigid if every finite positive expansion $T\supseteq S$ with $h_T=h_S$ also satisfies $g_T=g_S$. For $S\in\F$, rigidity holds precisely when
+\[
+ e=0 \quad\text{or}\quad E_j(S)\ne\varnothing\text{ for every }0\le j<u .
+\]
+\end{cor}
+\begin{proof}
+By Theorem~\ref{th:fibre}, every such $T$ belongs to $\F$. For $e=0$ all windows are empty. For $e>0$, a filled window stays filled under expansion. If one is empty, adjoining all missing interior moves fills it, changing its readout from $2$ to $4$ by Theorem~\ref{th:words}. This also covers $u=0$, when there are no windows.
+\end{proof}
+
+For a wider window take $d=5,e=2$. The three windows are $\{13,14\}$, $\{14,15\}$ and $\{15,16\}$. Adding $14$ alone gives the readout $(4,4,2)$, which is unaffected by adding $13$ as well. Adding $16$ fills the last window and produces a rigid rule. Thus equality of ordinary sequences within a fibre is exactly equality of the window-occupancy indicators.
+
+\newpage
+\section{Checking the two mex recurrences}
+Put $D_f(n)=\{f(n-s):s\in S,\ s\le n\}$. The ordinary value is $\mex D_g(n)$. At a nonterminal heap the pass value is $\mex(D_h(n)\cup\{g(n)\})$. Both values at a terminal heap are zero. Here $\mex$ denotes the least absent nonnegative integer. Strong induction gives uniqueness. To prove Theorem~\ref{th:words} it suffices to verify both equations below $3P$. Indeed $N+2b+P=3P-d$. Beyond the check window, decreasing a heap by $P$ preserves every legal move, every predecessor value and the same-heap pass value, since all predecessors after the decrease lie at or beyond $N$.
+
+\paragraph{Interval certificate.}
+Unroll three copies of $B_S$ and the initial word $I$ followed by two copies of $J$. Treat the last block of each $B_S$ as a variable symbol $*$ with possible values $2,4$. Clip target runs to $[0,3P)$. For a nonempty integer source run $[l,r)$, a forced move $s$ reaches it from exactly $[l+s,r+s)$. Allowing any $s\in[a,b]_{\mathbb Z}$ gives $[l+a,r+b)$. A pass reaches an ordinary run from its intersection with $[a,\infty)$. Empty source runs contribute no intervals.
+
+Apply the following checks to each target run. Coverage is by the union of the indicated intervals. Potential subtraction options use $[a,b]_{\mathbb Z}\cup\{2b\}$, and guaranteed ones use $a,b,2b$.
+\begin{enumerate}\setlength{\itemsep}{2pt}
+\item On an ordinary fixed run of value $c$, guaranteed fixed sources cover the target for each $k<c$. Every potential source avoids $c$, counting both possible values of $*$.
+\item On a variable run in period $q$, guaranteed fixed sources cover values $0,1,3$. No potential source supplies $4$. The only source run capable of supplying $2$ is $[qP+2b,qP+3a)$. Thus at $n=qP+L+j$ a legal $s$ supplies $2$ precisely when $2b+s\le L+j<3a+s$, or $a+j<s\le a+j+e$. This gives the claimed mex.
+\item On a pass run of value $c$, the guaranteed subtractions and the legal pass into a fixed ordinary run cover each $k<c$. All potential subtractions and the legal pass, allowing both values of $*$, avoid $c$.
+\end{enumerate}
+
+For completeness, the endpoint ordering reduces these interval tests to the three rows below. Form a list of all run endpoints shifted by $0,a,b,2b$, together with $0,a,3P$. Normalize by $d$ and put $t=e/d$. Each endpoint is affine in $t$. Sorting the distinct pairs $(f(0),f(1))$ lexicographically gives 56 pairs whose second coordinates are nondecreasing. Thus the order is fixed on $0<t<1$. Ties at the endpoints require separate checks.
+\begin{center}\small
+\begin{tabular}{@{}ccrrr@{}}\toprule
+$(d,e)$ & $(a,b)$ & $P$ & Ordinary runs tested & Pass runs tested\\\midrule
+\certrows\\\bottomrule\end{tabular}
+\end{center}
+These counts omit empty targets. To check coverage, sort the source intervals by left endpoint, start at the target's left edge, and extend the covered endpoint while the next interval meets it. The supplement \texttt{interval\_certificate.py} constructs the 56 pairs and performs the three checks by exact arithmetic. This proves Theorem~\ref{th:words} and the sufficient direction of Theorem~\ref{th:fibre}.
+
+\newpage
+\section{Recovering every compatible move set}
+Let $H=IJ^\infty$ and suppose $h_S=H$. For each $z\in S$ and $x\ge0$,
+\begin{equation}
+ H(x+z)\ne H(x). \label{eq:avoid}
+\end{equation}
+Indeed subtracting $z$ is legal at $x+z$ and retains the pass. This exclusion is the necessary condition in \cite[Lemma~1]{low}.
+
+Write $I_i$ for the absolute interval of the $i$th run in \eqref{eq:initial}, and $J_i$ for the interval of the $i$th run in the first tail word starting at $N$. Index runs from one, retaining the positions of zero-length runs. Two nonempty intervals $[l,r)$ and $[m,n)$ carrying the same value rule out every integer shift in $(m-r,n-l)$. Their intersection after translation contains an integer exactly at these shifts. The following pairs give the required cover. All eight pairs have nonempty runs for $d\ge1$.
+\begin{center}
+\begin{tabular}{@{}lrr@{}}\toprule Equal-value intervals & Left endpoint & Right endpoint\\\midrule
+\collisionrows\\\bottomrule\end{tabular}
+\end{center}
+The first two open intervals cover positive shifts below $a$ and strictly between $b$ and $2b$. Starting just above $2b$, each of the remaining intervals overlaps the preceding coverage. The last right endpoint is $20d+7e=N+P$. A shift $z\ge N+P$ satisfying \eqref{eq:avoid} would give another such shift $z-P\ge N$, by periodicity at $x+z-P$. Repetition reaches $[N,N+P)$, which lies strictly above $2b$. Hence $S\subseteq[a,b]_{\mathbb Z}\cup\{2b\}$.
+
+\paragraph{The three compulsory moves.}
+Deleting each proposed anchor from this upper set leaves a heap with two missing values smaller than $H(n)$. The table lists these values among the options obtained by subtraction. A pass can supply at most one of them.
+\begin{center}
+\begin{tabular}{@{}crrc@{}}\toprule Missing move & Heap $n$ & $H(n)$ & Missing option values\\\midrule
+\anchorrow\\\bottomrule\end{tabular}
+\end{center}
+At $a$ there is no smaller allowed move. At $3a+d-1=2a+b-1$, all small moves at most $b-1$ land in $[2a,3a)$, where $H=1$. The move $2b$ lands below $a$, where $H=0$. At $3a$, every move between $a$ and $b$ lands in $[a,2a]$, where the only possible values are $2$ and $1$. These are exactly the obstructions in the table. Thus $a,b,2b\in S$, completing the necessity proof of Theorem~\ref{th:fibre}.
+
+\newpage
+\section{Verification and scope}
+The Lean project implements ordinary moves and the shared pass on finite lists of positive integers. Membership determines legality, so ordering and repetitions have no effect. The definitions take the mex of the actual option values. The candidate words are introduced separately, and uniqueness of the recurrences identifies them with the game values. The project uses Lean~4.19.0 with its standard library.
+
+\begin{center}\small
+\begin{tabular}{@{}ll@{}}\toprule Manuscript statement & Lean declaration in \texttt{Fibres}\\\midrule
+Full inverse image in Theorem~\ref{th:fibre} & \texttt{same\_as\_base}\\
+Both sequences in Theorem~\ref{th:words} & \texttt{formulas}, \texttt{readout}\\
+Equality of ordinary sequences & \texttt{ordinary\_iff}\\
+Exact count in Corollary~\ref{cor:many} & \texttt{exponential\_fibre}, \texttt{primitive\_slice}\\
+Rigidity in Corollary~\ref{cor:rigid} & \texttt{rigidity\_iff}\\\bottomrule\end{tabular}
+\end{center}
+The count theorem constructs one index in $\{0,\ldots,2^m-1\}$ for each distinct ordinary sequence. It proves injectivity of the indexing and that every finite positive rule set with the same pass sequence is represented. The interval proofs in Lean verify the parameter inequalities directly. They can be replayed without running the certificate generator.
+
+As a computational cross-check, direct game-tree recurrences evaluated 10,240 choices of $(d,e,S)$ for $1\le d\le10$, including $e=0,d$. All 4,851,609 pairs of heap values agreed with the words. A separate inverse test enumerated every subset of $\{1,\ldots,20\}$ for $(d,e)=(3,1)$ and compared the first 150 pass values. Exactly four of the 1,048,576 sets survived, the sets $\{7,10,20\}\cup X$ for $X\subseteq\{8,9\}$. The supplement supplies the raw output and the scripts for both checks.
+
+The case $(d,e)=(2,1)$ specializes to Low's pair. Along $e=1$ the maximal subtraction is $6d+2$, while the fibre contains $2^{d-1}$ ordinary sequences. The same formula gives rigidity on the boundary rays $e=0$ and $e=d$. The general classification asked for in \cite[Sec.~7]{low} remains open. In particular, the maximum possible fibre multiplicity at a prescribed largest move is a separate extremal problem.
+
+\paragraph{AI assistance.}
+This manuscript was prepared at the request of Jiacong Liang. OpenAI Codex conducted the literature search, identified the parameter family, derived and formalized the proofs, implemented the checks and drafted the text. The source package accompanies the manuscript for independent review.
+\input{references}
+\end{document}

@@ -1,0 +1,316 @@
+[
+  {
+    "source": "arXiv title/abstract",
+    "url": "https://export.arxiv.org/api/query?search_query=%28ti%3Asubtraction%20OR%20ti%3A%22subtraction%20Nim%22%29%20AND%20%28ti%3Apass%20OR%20abs%3A%22pass-equivalent%22%29&start=0&max_results=70",
+    "result": {
+      "total": "9",
+      "records": [
+        {
+          "id": "http://arxiv.org/abs/2605.14321v1",
+          "title": "A Subtraction Nim with a Pass"
+        },
+        {
+          "id": "http://arxiv.org/abs/2611.30147v2",
+          "title": "Compatible expansions and rigidity in subtraction games with a single pass"
+        },
+        {
+          "id": "http://arxiv.org/abs/1712.07077v1",
+          "title": "High-resolution Observations of Halpha Spectra with a Subtractive Double Pass"
+        },
+        {
+          "id": "http://arxiv.org/abs/2012.05626v1",
+          "title": "Denoising-based Turbo Message Passing for Compressed Video Background Subtraction"
+        },
+        {
+          "id": "http://arxiv.org/abs/2610.25829v1",
+          "title": "A classification of the Nim-sequences for the two-element subtraction game with a single pass"
+        },
+        {
+          "id": "http://arxiv.org/abs/2312.02555v1",
+          "title": "Optical capabilities of the Multichannel Subtractive Double Pass (MSDP) for imaging spectroscopy and polarimetry at the Meudon Solar Tower"
+        },
+        {
+          "id": "http://arxiv.org/abs/2310.05497v1",
+          "title": "A proposal for imaging spectro-polarimetry with a new generation Multichannel Subtractive Double Pass (MSDP) onboard the EST telescope"
+        },
+        {
+          "id": "http://arxiv.org/abs/2312.06213v1",
+          "title": "Capabilities of a 24 -channel slicer for imaging spectroscopy with the Multichannel Subtractive Double Pass (MSDP) on 8-meter class solar spectrographs"
+        },
+        {
+          "id": "http://arxiv.org/abs/2311.05225v1",
+          "title": "Note concerning a high spectral resolution slicer for imaging spectro-polarimetry with the new generation Multichannel Subtractive Double Pass (MSDP) onboard the future EST telescope"
+        }
+      ]
+    }
+  },
+  {
+    "source": "Crossref title",
+    "url": "https://api.crossref.org/works?rows=12&select=title,DOI&query.title=subtraction%20games%20single%20pass%20compatible%20expansions%20rigidity",
+    "result": [
+      {
+        "title": [
+          "Cumulative Subtraction Games"
+        ],
+        "DOI": "10.37236/7904"
+      },
+      {
+        "title": [
+          "Partizan subtraction games"
+        ],
+        "DOI": "10.1515/9783110755411-008"
+      },
+      {
+        "title": [
+          "Aperiodic Subtraction Games"
+        ],
+        "DOI": "10.37236/2015"
+      },
+      {
+        "title": [
+          "Partizan octal games: Partizan subtraction games"
+        ],
+        "DOI": "10.1007/bf01780638"
+      },
+      {
+        "title": [
+          "Multi-player subtraction games"
+        ],
+        "DOI": "10.1016/j.tcs.2016.10.016"
+      },
+      {
+        "title": [
+          "Analyzing rigidity with pebble games"
+        ],
+        "DOI": "10.1145/1377676.1377715"
+      },
+      {
+        "title": [
+          "A brief conversation about subtraction games"
+        ],
+        "DOI": "10.1017/9781009565486.003"
+      },
+      {
+        "title": [
+          "Single-photon subtraction"
+        ],
+        "DOI": "10.1038/nphoton.2017.156"
+      },
+      {
+        "title": [
+          "Winning strategies for aperiodic subtraction games"
+        ],
+        "DOI": "10.1016/j.tcs.2011.11.025"
+      },
+      {
+        "title": [
+          "Computational Hardness of Multidimensional Subtraction Games"
+        ],
+        "DOI": "10.1007/978-3-030-50026-9_17"
+      },
+      {
+        "title": [
+          "Rotational beta expansions and Schmidt games"
+        ],
+        "DOI": "10.1007/s10474-025-01555-x"
+      },
+      {
+        "title": [
+          "Peroperative Digital Subtraction Angiography with Band-Pass Filtration"
+        ],
+        "DOI": "10.1007/978-3-642-73134-1_60"
+      }
+    ]
+  },
+  {
+    "source": "OpenAlex search",
+    "url": "https://api.openalex.org/works?per_page=12&select=id,display_name,doi&search=subtraction%20games%20with%20a%20single%20pass",
+    "result": [
+      {
+        "id": "https://openalex.org/W7239391101",
+        "display_name": "Compatible expansions and rigidity in subtraction games with a single pass",
+        "doi": "https://doi.org/10.48550/arxiv.2611.30147"
+      },
+      {
+        "id": "https://openalex.org/W7222998913",
+        "display_name": "A classification of the Nim-sequences for the two-element subtraction game with a single pass",
+        "doi": "https://doi.org/10.48550/arxiv.2610.25829"
+      },
+      {
+        "id": "https://openalex.org/W1484510517",
+        "display_name": "Subtraction Division Games",
+        "doi": "https://doi.org/10.48550/arxiv.1201.0171"
+      },
+      {
+        "id": "https://openalex.org/W2797906793",
+        "display_name": "Faster Evaluation of Subtraction Games",
+        "doi": "https://doi.org/10.4230/lipics.fun.2018.20"
+      },
+      {
+        "id": "https://openalex.org/W7240530896",
+        "display_name": "An Explicit Construction of Single-Heap Subtraction Games with Exponential Outcome Periods",
+        "doi": "https://doi.org/10.5281/zenodo.24636177"
+      },
+      {
+        "id": "https://openalex.org/W2799699763",
+        "display_name": "Subtraction Games: Range and Strict Periodicity",
+        "doi": null
+      },
+      {
+        "id": "https://openalex.org/W7211882563",
+        "display_name": "Purely Periodic Three-move Subtraction Games",
+        "doi": "https://doi.org/10.48550/arxiv.2609.05358"
+      },
+      {
+        "id": "https://openalex.org/W2884074078",
+        "display_name": "Connected Subtraction Games on Subdivided Stars",
+        "doi": "https://doi.org/10.48550/arxiv.1807.10468"
+      },
+      {
+        "id": "https://openalex.org/W7239348864",
+        "display_name": "Quadratic periods and preperiods in subtraction games with one varying move",
+        "doi": "https://doi.org/10.48550/arxiv.2611.28065"
+      },
+      {
+        "id": "https://openalex.org/W7161245234",
+        "display_name": "A Subtraction Nim with a Pass",
+        "doi": "https://doi.org/10.48550/arxiv.2605.14321"
+      },
+      {
+        "id": "https://openalex.org/W2601847885",
+        "display_name": "Regularity in the G-Sequences of Octal Games with a Pass",
+        "doi": "https://doi.org/10.5281/zenodo.7608895"
+      },
+      {
+        "id": "https://openalex.org/W2130297267",
+        "display_name": "Educational Games for Learning",
+        "doi": "https://doi.org/10.13189/ujer.2014.020305"
+      }
+    ]
+  },
+  {
+    "source": "Semantic Scholar cited by Low",
+    "url": "https://api.semanticscholar.org/graph/v1/paper/ARXIV:2611.30147/citations?fields=title,externalIds&limit=100",
+    "result": {
+      "offset": 0,
+      "data": []
+    }
+  },
+  {
+    "source": "Crossref Ho",
+    "url": "https://api.crossref.org/works/10.1016/j.tcs.2015.03.025",
+    "result": {
+      "DOI": "10.1016/j.tcs.2015.03.025",
+      "title": [
+        "On the expansion of three-element subtraction sets"
+      ],
+      "volume": "582",
+      "page": "35-47",
+      "published": {
+        "date-parts": [
+          [
+            2015,
+            5
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "source": "arXiv broader combinatorics/game theory",
+    "url": "https://export.arxiv.org/api/query?search_query=%28cat%3Amath.CO%20OR%20cat%3Acs.GT%29%20AND%20%28ti%3Apass%20OR%20abs%3A%22pass%20move%22%29%20AND%20%28abs%3Asubtraction%20OR%20abs%3A%22Sprague-Grundy%22%29&max_results=120",
+    "result": {
+      "total": "5",
+      "records": [
+        {
+          "id": "http://arxiv.org/abs/2611.30147v2",
+          "title": "Compatible expansions and rigidity in subtraction games with a single pass"
+        },
+        {
+          "id": "http://arxiv.org/abs/2605.14321v1",
+          "title": "A Subtraction Nim with a Pass"
+        },
+        {
+          "id": "http://arxiv.org/abs/2207.09134v1",
+          "title": "Multi-Dimensional Chocolate and Nim with a Pass"
+        },
+        {
+          "id": "http://arxiv.org/abs/2607.18682v1",
+          "title": "A duality of misère games and play with a pass"
+        },
+        {
+          "id": "http://arxiv.org/abs/2610.25829v1",
+          "title": "A classification of the Nim-sequences for the two-element subtraction game with a single pass"
+        }
+      ]
+    }
+  },
+  {
+    "source": "arXiv phrase in all fields",
+    "url": "https://export.arxiv.org/api/query?search_query=all%3A%22pass-state%20rigidity%22%20OR%20all%3A%22pass-equivalent%22&max_results=120",
+    "result": {
+      "total": "7",
+      "records": [
+        {
+          "id": "http://arxiv.org/abs/2611.30147v2",
+          "title": "Compatible expansions and rigidity in subtraction games with a single pass"
+        },
+        {
+          "id": "http://arxiv.org/abs/math/0006040v1",
+          "title": "Classification of links up to self $#$-move"
+        },
+        {
+          "id": "http://arxiv.org/abs/1603.00267v2",
+          "title": "Band-Passes and Long Virtual Knot Concordance"
+        },
+        {
+          "id": "http://arxiv.org/abs/1311.3383v1",
+          "title": "Seifert surfaces in open books, and pass moves on links"
+        },
+        {
+          "id": "http://arxiv.org/abs/2610.26283v1",
+          "title": "Trust Your Targets: Is Target Propagation Block-Diagonal Gauss-Newton?"
+        },
+        {
+          "id": "http://arxiv.org/abs/2604.26355v7",
+          "title": "Shorthand for Thought: Compressing LLM Reasoning via Entropy-Guided Supertokens"
+        },
+        {
+          "id": "http://arxiv.org/abs/2506.24056v4",
+          "title": "Logit-Gap Steering: A Forward-Pass Diagnostic for Alignment Robustness"
+        }
+      ]
+    }
+  },
+  {
+    "source": "DataCite title keywords",
+    "url": "https://api.datacite.org/dois?query=titles.title%3Asubtraction+AND+titles.title%3Apass&page%5Bsize%5D=50",
+    "result": {
+      "total": 5,
+      "records": [
+        {
+          "id": "10.48550/arxiv.2611.30147",
+          "title": "Compatible expansions and rigidity in subtraction games with a single pass"
+        },
+        {
+          "id": "10.5281/zenodo.24206162",
+          "title_excerpt": "QUANTUM SENSING FOR MICROROBOT LOCALIZATION FAMILY 13 / F061-F065 / THE OTHER SIDE OF THE RESEARCH MONOGRAPH Feng Cheng-en (33) x STARLI / White Rainb",
+          "title_characters": 11073
+        },
+        {
+          "id": "10.5281/zenodo.24206163",
+          "title_excerpt": "QUANTUM SENSING FOR MICROROBOT LOCALIZATION FAMILY 13 / F061-F065 / THE OTHER SIDE OF THE RESEARCH MONOGRAPH Feng Cheng-en (33) x STARLI / White Rainb",
+          "title_characters": 11073
+        },
+        {
+          "id": "10.48550/arxiv.2610.25829",
+          "title": "A classification of the Nim-sequences for the two-element subtraction game with a single pass"
+        },
+        {
+          "id": "10.48550/arxiv.2605.14321",
+          "title": "A Subtraction Nim with a Pass"
+        }
+      ]
+    }
+  }
+]

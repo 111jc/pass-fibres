@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this proof and reproduction package, please cite the accompanying manuscript using the preferred citation below."
+type: software
+license: MIT
+title: "Exponential fibres of the single-pass subtraction game — proof and reproduction package"
+version: "1.0"
+authors:
+  - family-names: "Liang"
+    given-names: "Jiacong"
+preferred-citation:
+  type: unpublished
+  license: CC-BY-4.0
+  title: "Exponential fibres of the single-pass subtraction game"
+  authors:
+    - family-names: "Liang"
+      given-names: "Jiacong"
+  year: 2026
+  version: "1.0"
+  notes: "Author-review manuscript. Chinese author name: 梁家聪. 单次过手减法博弈的指数级原像"

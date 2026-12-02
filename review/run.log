@@ -1,0 +1,48 @@
+Project: pass-fibres
+SHA-256: 36 files; 1 original manifests.
+Fresh source copy; no prior build cache.
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+
+[source] $ python verify.py
+All listed release hashes matched.
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+✔ [2/9] Built Fibres.Game
+✔ [3/9] Built Fibres.Words
+✔ [4/9] Built Fibres.PassCheck
+✔ [5/9] Built Fibres.Inverse
+✔ [6/9] Built Fibres.PlainCheck
+✔ [7/9] Built Fibres.Results
+ℹ [8/9] Built Fibres
+info: .\.\.\.\Fibres.lean:3:0: 'Fibres.actual' depends on axioms: [propext, Quot.sound]
+info: .\.\.\.\Fibres.lean:4:0: 'Fibres.formulas' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Fibres.lean:5:0: 'Fibres.same_as_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Fibres.lean:6:0: 'Fibres.readout' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Fibres.lean:7:0: 'Fibres.ordinary_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Fibres.lean:8:0: 'Fibres.rigidity_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Fibres.lean:9:0: 'Fibres.coded_window' depends on axioms: [propext, Quot.sound]
+info: .\.\.\.\Fibres.lean:10:0: 'Fibres.exponential_fibre' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Fibres.lean:11:0: 'Fibres.primitive_slice' depends on axioms: [propext, Quot.sound]
+Build completed successfully.
+'Fibres.actual' depends on axioms: [propext, Quot.sound]
+'Fibres.formulas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fibres.same_as_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fibres.readout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fibres.ordinary_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fibres.rigidity_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fibres.coded_window' depends on axioms: [propext, Quot.sound]
+'Fibres.exponential_fibre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fibres.primitive_slice' depends on axioms: [propext, Quot.sound]
+Replayed 1671 safe total declarations from the project.
+Verified presence of 9 selected theorems. Project axioms: 0.
+Distinct affine endpoint functions: 56
+Boundary ratios (including 0 and 1): 2
+Open cells: 1
+Exact boundary and interior representatives checked: 3
+Largest denominator among representatives: 2
+Independent game computation matched the archived JSON.
+{"family_rules": 10240, "heap_pairs": 4851609, "parameter_pairs": 65}
+d=2, e=1: 16384 candidate sets, 2 matches on 105 heaps.
+d=3, e=1: 1048576 candidate sets, 4 matches on 150 heaps.
+Exit 0
+
+PASS
