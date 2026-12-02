@@ -1,5 +1,7 @@
 # 单次过手减法博弈的指数级原像
 
+复现包 v1.0.0 已在 Zenodo 归档，版本 DOI 为 `10.5281/zenodo.24741923`。[Zenodo 归档](https://doi.org/10.5281/zenodo.24741923) · [GitHub Release](https://github.com/111jc/pass-fibres/releases/tag/v1.0.0)
+
 [中文阅读稿](paper/zh.pdf) · [英文阅读稿](paper/en.pdf) · [本次运行日志](review/run.log)
 
 刻画所有产生同一过手可用态序列的有限步长集，并构造具有 2^m 种不同普通态序列的族。
